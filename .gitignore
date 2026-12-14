@@ -1,0 +1,13 @@
+.idea/
+.venv/
+data/
+data_unused/
+__pycache__/
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.HEIC
+*.heic
+*.pth
+tess.py
