@@ -9,5 +9,4 @@ __pycache__/
 *.JPEG
 *.HEIC
 *.heic
-*.pth
 tess.py
